@@ -1,0 +1,21 @@
+{
+  "folders": [
+    {
+      "name": "claude",
+      "path": ".claude",
+    },
+    {
+      "name": "host",
+      "path": "host",
+    },
+    {
+      "name": "apps",
+      "path": "apps",
+    },
+    {
+      "name": "db",
+      "path": "db",
+    },
+  ],
+  "settings": {},
+}

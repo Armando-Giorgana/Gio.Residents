@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{00d1a9c2-b5f0-4af3-8072-f6c62b433612}") = "Gio.Residents.db", "Gio.Residents.db.sqlproj", "{60430eea-ed3d-47f6-919d-62e3e29b9d65}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AnyCPU = Debug|AnyCPU
+		Release|AnyCPU = Release|AnyCPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60430eea-ed3d-47f6-919d-62e3e29b9d65}.Debug|AnyCPU.ActiveCfg = Debug|AnyCPU
+		{60430eea-ed3d-47f6-919d-62e3e29b9d65}.Debug|AnyCPU.Build.0 = Debug|AnyCPU
+		{60430eea-ed3d-47f6-919d-62e3e29b9d65}.Release|AnyCPU.ActiveCfg = Release|AnyCPU
+		{60430eea-ed3d-47f6-919d-62e3e29b9d65}.Release|AnyCPU.Build.0 = Release|AnyCPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ff999a9c-0cf1-4f68-9cc2-0c0c01946ba4}
+	EndGlobalSection
+EndGlobal

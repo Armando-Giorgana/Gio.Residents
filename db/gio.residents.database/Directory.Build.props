@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Build settings kept OUT of Gio.Residents.db.sqlproj on purpose.
+
+  The VS Code "SQL Database Projects" extension rewrites the .sqlproj whenever
+  folders/files are added through it, and strips elements it doesn't round-trip
+  (the master.dacpac <ArtifactReference> and <SuppressTSqlWarnings>).
+
+  Directory.Build.props is auto-imported by MSBuild and the extension leaves it
+  alone, so these settings survive project-file rewrites.
+-->
+<Project>
+  <ItemGroup>
+    <!-- System database reference: resolves built-in system objects. -->
+    <ArtifactReference Include="$(SystemDacpacsLocation)/SystemDacpacs/AzureV12/master.dacpac">
+      <HintPath>$(SystemDacpacsLocation)/SystemDacpacs/AzureV12/master.dacpac</HintPath>
+      <SuppressMissingDependenciesErrors>False</SuppressMissingDependenciesErrors>
+    </ArtifactReference>
+  </ItemGroup>
+</Project>
