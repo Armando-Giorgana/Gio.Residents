@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Gio.Residents.Model</RootNamespace>
+    <AssemblyName>Gio.Residents.Model</AssemblyName>
+  </PropertyGroup>
+
+</Project>

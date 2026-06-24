@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Gio.Residents.Api</RootNamespace>
+    <AssemblyName>Gio.Residents.Api</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="11.9.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Gio.Residents.Services\Gio.Residents.Services.csproj" />
+    <ProjectReference Include="..\Gio.Residents.Repositories.PostgresSql\Gio.Residents.Repositories.PostgresSql.csproj" />
+    <ProjectReference Include="..\Gio.Residents.Interfaces\Gio.Residents.Interfaces.csproj" />
+    <ProjectReference Include="..\Gio.Residents.Model\Gio.Residents.Model.csproj" />
+  </ItemGroup>
+
+</Project>

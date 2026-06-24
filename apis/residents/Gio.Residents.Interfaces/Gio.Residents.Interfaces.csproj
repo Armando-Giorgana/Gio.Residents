@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Gio.Residents.Interfaces</RootNamespace>
+    <AssemblyName>Gio.Residents.Interfaces</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Gio.Residents.Model\Gio.Residents.Model.csproj" />
+  </ItemGroup>
+
+</Project>

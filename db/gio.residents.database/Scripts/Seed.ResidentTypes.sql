@@ -1,12 +1,6 @@
-MERGE [dbo].[ResidentTypes] AS target
-USING (
-    VALUES
-        (1, 'Home'),
-        (2, 'Department')
-) AS source ([Id], [Name])
-ON (target.[Id] = source.[Id])
-WHEN MATCHED THEN
-    UPDATE SET [Name] = source.[Name]
-WHEN NOT MATCHED THEN
-    INSERT ([Id], [Name])
-    VALUES (source.[Id], source.[Name]);
+INSERT INTO resident_types (id, name)
+VALUES
+    (1, 'Home'),
+    (2, 'Department')
+ON CONFLICT (id) DO UPDATE
+    SET name = EXCLUDED.name;

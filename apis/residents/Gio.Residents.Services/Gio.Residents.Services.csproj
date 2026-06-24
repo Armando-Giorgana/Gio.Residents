@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Gio.Residents.Services</RootNamespace>
+    <AssemblyName>Gio.Residents.Services</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Gio.Residents.Interfaces\Gio.Residents.Interfaces.csproj" />
+    <ProjectReference Include="..\Gio.Residents.Repositories.PostgresSql\Gio.Residents.Repositories.PostgresSql.csproj" />
+    <ProjectReference Include="..\Gio.Residents.Model\Gio.Residents.Model.csproj" />
+  </ItemGroup>
+
+</Project>

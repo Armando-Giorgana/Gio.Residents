@@ -1,0 +1,18 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!--
+      Keep compiler warnings as errors, but do NOT fail the build on NuGet audit
+      findings (NU1900 fetch failures, NU1901-1904 advisories). Advisories are
+      disclosed over time against pinned third-party versions, so treating them
+      as errors makes an otherwise-unchanged build non-reproducible. They still
+      surface as warnings.
+    -->
+    <WarningsNotAsErrors>NU1900;NU1901;NU1902;NU1903;NU1904</WarningsNotAsErrors>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+</Project>

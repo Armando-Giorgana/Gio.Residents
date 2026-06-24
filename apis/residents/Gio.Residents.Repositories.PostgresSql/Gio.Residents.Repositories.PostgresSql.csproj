@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Gio.Residents.Repositories.PostgresSql</RootNamespace>
+    <AssemblyName>Gio.Residents.Repositories.PostgresSql</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
+    <PackageReference Include="RepoDb.PostgreSql" Version="1.13.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Gio.Residents.Model\Gio.Residents.Model.csproj" />
+  </ItemGroup>
+
+</Project>
