@@ -40,19 +40,22 @@ Create every file listed below. Use `apps/resident.app/` as the reference implem
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview --port PORT"
+    "preview": "vite preview --port PORT",
+    "start": "vite preview --port PORT"
   },
-  "dependencies": { "react": "^18.3.1", "react-dom": "^18.3.1" },
+  "dependencies": { "react": "catalog:", "react-dom": "catalog:" },
   "devDependencies": {
-    "@originjs/vite-plugin-federation": "^1.3.6",
-    "@types/react": "^18.3.5",
-    "@types/react-dom": "^18.3.0",
-    "@vitejs/plugin-react": "^4.3.1",
-    "typescript": "^5.5.3",
-    "vite": "^5.4.1"
+    "@originjs/vite-plugin-federation": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:"
   }
 }
 ```
+
+> This is a **pnpm workspace** with a shared dependency catalog. Versions are not hardcoded here — `catalog:` resolves them from the `catalog:` block in `pnpm-workspace.yaml` at the repo root. If the new app needs a dependency that isn't in the catalog yet, add it to `pnpm-workspace.yaml` first, then reference it as `catalog:`.
 
 ### `tsconfig.json`, `tsconfig.app.json`, `tsconfig.node.json`
 Identical to `apps/resident.app/` — copy them verbatim.
@@ -167,7 +170,7 @@ declare module '[name]App/[Name]Page' {
 
 ## Step 6 — Install dependencies
 
-Run `npm install` inside `apps/[name].app/`.
+Run `pnpm install` from the **repo root**. The new `apps/[name].app/` folder is matched automatically by the `apps/*` workspace glob in `pnpm-workspace.yaml` — no workspace edit is needed.
 
 ---
 

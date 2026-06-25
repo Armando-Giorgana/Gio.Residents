@@ -1,0 +1,15 @@
+{
+  "name": "gio-residents-monorepo",
+  "private": true,
+  "packageManager": "pnpm@9.14.2",
+  "engines": {
+    "pnpm": ">=9.5.0"
+  },
+  "scripts": {
+    "dev": "pnpm run build:remotes && pnpm -r --parallel run start",
+    "build": "pnpm -r run build",
+    "build:remotes": "pnpm --filter \"./apps/*\" run build",
+    "preview": "pnpm -r --parallel run preview",
+    "dev:host": "pnpm --filter gio dev"
+  }
+}

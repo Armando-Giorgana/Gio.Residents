@@ -1,14 +1,14 @@
-import { lazy, Suspense, useState } from 'react'
-import './App.css'
+import { lazy, Suspense, useState } from "react";
+import "./App.css";
 
-const ResidentsPage = lazy(() => import('residentApp/ResidentsPage'))
-const TranslationPage = lazy(() => import('translationApp/TranslationPage'))
-const EventsPage = lazy(() => import('eventsApp/EventsPage'))
+const ResidentsPage = lazy(() => import("residentApp/ResidentsPage"));
+const TranslationPage = lazy(() => import("translationApp/TranslationPage"));
+const EventsPage = lazy(() => import("eventsApp/EventsPage"));
 
-type Page = 'residents' | 'translation' | 'events'
+type Page = "residents" | "translation" | "events";
 
 export default function App() {
-  const [activePage, setActivePage] = useState<Page | null>(null)
+  const [activePage, setActivePage] = useState<Page | null>(null);
 
   return (
     <div className="layout">
@@ -19,22 +19,22 @@ export default function App() {
         </div>
         <nav className="sidebar-nav">
           <button
-            className={`nav-item ${activePage === 'residents' ? 'nav-item--active' : ''}`}
-            onClick={() => setActivePage('residents')}
+            className={`nav-item ${activePage === "residents" ? "nav-item--active" : ""}`}
+            onClick={() => setActivePage("residents")}
           >
             <span className="nav-item-icon">👥</span>
             Residents
           </button>
-<button
-            className={`nav-item ${activePage === 'translation' ? 'nav-item--active' : ''}`}
-            onClick={() => setActivePage('translation')}
+          <button
+            className={`nav-item ${activePage === "translation" ? "nav-item--active" : ""}`}
+            onClick={() => setActivePage("translation")}
           >
             <span className="nav-item-icon">🌐</span>
             Translation
           </button>
           <button
-            className={`nav-item ${activePage === 'events' ? 'nav-item--active' : ''}`}
-            onClick={() => setActivePage('events')}
+            className={`nav-item ${activePage === "events" ? "nav-item--active" : ""}`}
+            onClick={() => setActivePage("events")}
           >
             <span className="nav-item-icon">📅</span>
             Events
@@ -49,22 +49,22 @@ export default function App() {
             <p>Select an option from the menu to get started.</p>
           </div>
         )}
-        {activePage === 'residents' && (
+        {activePage === "residents" && (
           <Suspense fallback={<div className="loading">Loading…</div>}>
             <ResidentsPage />
           </Suspense>
         )}
-{activePage === 'translation' && (
+        {activePage === "translation" && (
           <Suspense fallback={<div className="loading">Loading…</div>}>
             <TranslationPage />
           </Suspense>
         )}
-        {activePage === 'events' && (
+        {activePage === "events" && (
           <Suspense fallback={<div className="loading">Loading…</div>}>
             <EventsPage />
           </Suspense>
         )}
       </main>
     </div>
-  )
+  );
 }
